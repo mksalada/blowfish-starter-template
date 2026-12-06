@@ -1,5 +1,6 @@
 ---
 title: "多创作者模式"
+featureimage: "images/v3/multiple-authors.png"
 weight: 8
 draft: false
 description: "为你的文章设置多个作者。"
@@ -31,14 +32,14 @@ _注意：社交参数中的 `key` 将会默认获取主题的图标 icon，当�
     "image" : "img/nuno_avatar.jpg",
     "bio": "Theme Creator",
     "social": [
+        { "link": "https://n9o.xyz" },
+        { "email": "mailto:nuno@n9o.xyz" },
         { "linkedin": "https://linkedin.com/in/nunocoracao" },
-        { "twitter": "https://twitter.com/nunocoracao" },
-        { "instagram": "https://instagram.com/nunocoracao" },
-        { "medium": "https://medium.com/@nunocoracao" },
+        { "x-twitter": "https://twitter.com/nunocoracao" },
+        { "bluesky": "https://bsky.app/profile/nuno.bsky.social" },
         { "github": "https://github.com/nunocoracao" },
-        { "goodreads": "http://goodreads.com/nunocoracao" },
-        { "keybase": "https://keybase.io/nunocoracao" },
-        { "reddit": "https://reddit.com/user/nunoheart" }
+        { "instagram": "https://instagram.com/nunocoracao" },
+        { "goodreads": "http://goodreads.com/nunocoracao" }
     ]
 }
 ```
