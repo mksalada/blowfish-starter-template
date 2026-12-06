@@ -20,9 +20,11 @@ article:
   this_article: "Cet article"
   related_articles: "Articles connexes"
   reply_by_email: "Répondre par email"
+  reply_to: "Réponse à {{ .Title }}"
   zen_mode_title:
     enable: "Activer le mode zen"
     disable: "Désactiver le mode zen"
+  opens_new_tab: "s'ouvre dans un nouvel onglet"
 
 a11y:
   title: "Paramètres d'accessibilité"
@@ -75,3 +77,13 @@ shortcode:
 
 recent:
   show_more: "Voir plus"
+
+cookie_notice:
+  message_with_link: "Ce site utilise des cookies et des technologies similaires. Lisez notre politique de confidentialité"
+  message: "Ce site utilise des cookies et des technologies similaires. En utilisant ce site, vous acceptez cela."
+  privacy_policy: "politique de confidentialité"
+  button: "Compris"
+  image_alt: "Icône de cookie"
+
+kofi:
+  support_me: "Soutenez-moi"
