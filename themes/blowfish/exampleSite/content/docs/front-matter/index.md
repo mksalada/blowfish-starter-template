@@ -1,5 +1,6 @@
 ---
 title: "Front Matter"
+featureimage: "images/v3/front-matter.png"
 weight: 7
 draft: false
 description: "All the front matter variables available in Blowfish."
@@ -17,6 +18,7 @@ Front matter parameter default values are inherited from the theme's [base confi
 | Name | Default | Description |
 | --- | --- | --- |
 | `title` | _Not set_ | The name of the article. |
+| `seoTitle` | `title` | Optionally overrides the HTML page title (`<title>`) and corresponding `<meta name="title">` tag on non-home pages. Defaults to the regular page title when not set or empty. |
 | `description` | _Not set_ | The text description for the article. It is used in the HTML metadata. |
 | `externalUrl` | _Not set_ | If this article is published on a third-party website, the URL to this article. Providing a URL will prevent a content page being generated and any references to this article will link directly to the third-party website. |
 | `editURL` | `article.editURL` | When `showEdit` is active, the URL for the edit link. |
@@ -42,6 +44,7 @@ Front matter parameter default values are inherited from the theme's [base confi
 | `showPagination` | `article.showPagination` | Whether or not the next/previous article links are displayed in the article footer. |
 | `invertPagination` | `article.invertPagination` | Whether or not to flip the direction of the next/previous article links. |
 | `showReadingTime` | `article.showReadingTime` | Whether or not the article reading time is displayed. |
+| `showReadingProgress` | `article.showReadingProgress` | Whether or not the reading progress bar is displayed on this article. |
 | `showTaxonomies` | `article.showTaxonomies` | Whether or not the taxonomies that relate to this article are displayed. |
 | `showTableOfContents` | `article.showTableOfContents` | Whether or not the table of contents is displayed on this article. |
 | `showWordCount` | `article.showWordCount` | Whether or not the article word count is displayed. |
