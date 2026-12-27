@@ -26,9 +26,11 @@ article:
   this_article: "この記事"
   related_articles: "関連記事"
   reply_by_email: "メールで返信"
+  reply_to: "{{ .Title }} への返信"
   zen_mode_title:
     enable: "Zenモードを有効にする"
     disable: "Zenモードを無効にする"
+  opens_new_tab: "新しいタブで開きます"
 
 a11y:
   title: "アクセシビリティ設定"
@@ -66,6 +68,8 @@ search:
   open_button_title: "検索 (/)"
   close_button_title: "閉じる (Esc)"
   input_placeholder: "検索"
+  no_results: "結果が見つかりません"
+  results_count: "結果: %d 件"
 
 sharing:
   email: " Eメールを送る"
@@ -101,3 +105,13 @@ admonition:
   tip: ヒント
   todo: TODO
   warning: 警告
+
+cookie_notice:
+  message_with_link: "このウェブサイトはCookieおよび類似の技術を使用しています。プライバシーポリシーをお読みください"
+  message: "このウェブサイトはCookieおよび類似の技術を使用しています。このウェブサイトを利用することで、これに同意したものとみなされます。"
+  privacy_policy: "プライバシーポリシー"
+  button: "了解しました"
+  image_alt: "Cookie アイコン"
+
+kofi:
+  support_me: "支援する"
