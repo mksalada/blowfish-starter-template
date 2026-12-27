@@ -26,9 +26,11 @@ article:
   this_article: "Denne artikel"
   related_articles: "Relateret"
   reply_by_email: "Svar via email"
+  reply_to: "Svar på {{ .Title }}"
   zen_mode_title:
     enable: "Aktiver zen mode"
     disable: "Deaktiver zen mode"
+  opens_new_tab: "åbner i en ny fane"
 
 a11y:
   title: "Tilgængelighedsindstillinger"
@@ -66,6 +68,8 @@ search:
   open_button_title: "Søg (/)"
   close_button_title: "Luk (Esc)"
   input_placeholder: "Søg"
+  no_results: "Ingen resultater"
+  results_count: "Resultater: %d"
 
 sharing:
   email: "Send via email"
@@ -85,3 +89,13 @@ shortcode:
 
 recent:
   show_more: "Vis mere"
+
+cookie_notice:
+  message_with_link: "Denne hjemmeside bruger cookies og lignende teknologier. Læs vores privatlivspolitik"
+  message: "Denne hjemmeside bruger cookies og lignende teknologier. Ved at bruge denne hjemmeside accepterer du dette."
+  privacy_policy: "privatlivspolitik"
+  button: "Forstået"
+  image_alt: "Cookie-ikon"
+
+kofi:
+  support_me: "Støt mig"

@@ -20,6 +20,8 @@ article:
   this_article: "This Article"
   related_articles: "Related"
   reply_by_email: "השב בדוא\"ל"
+  reply_to: "תגובה ל-{{ .Title }}"
+  opens_new_tab: "נפתח בלשונית חדשה"
 
 a11y:
   title: "הגדרות נגישות"
@@ -57,6 +59,8 @@ search:
   open_button_title: "חיפוש (/)"
   close_button_title: "סגירה (Esc)"
   input_placeholder: "חיפוש"
+  no_results: "אין תוצאות"
+  results_count: "תוצאות: %d"
 
 sharing:
   email: "שליחת אימייל"
@@ -72,3 +76,13 @@ shortcode:
 
 recent:
   show_more: "להראות יותר"
+
+cookie_notice:
+  message_with_link: "אתר זה משתמש בעוגיות ובטכנולוגיות דומות. קראו את מדיניות הפרטיות שלנו"
+  message: "אתר זה משתמש בעוגיות ובטכנולוגיות דומות. בשימוש באתר זה, אתם מסכימים לכך."
+  privacy_policy: "מדיניות הפרטיות שלנו"
+  button: "הבנתי"
+  image_alt: "סמל קובץ Cookie"
+
+kofi:
+  support_me: "תמכו בי"

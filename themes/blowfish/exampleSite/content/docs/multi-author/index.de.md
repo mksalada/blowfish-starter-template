@@ -1,5 +1,6 @@
 ---
 title: "Mehrere Autoren"
+featureimage: "images/v3/multiple-authors.png"
 weight: 8
 draft: false
 description: "Konfigurieren Sie mehrere Autoren für Ihre Artikel."
@@ -33,14 +34,14 @@ _Hinweis: Der Schlüssel im Social-Objekt wird verwendet, um eines der Theme-Ico
     "image" : "img/nuno_avatar.jpg",
     "bio": "Theme Creator",
     "social": [
+        { "link": "https://n9o.xyz" },
+        { "email": "mailto:nuno@n9o.xyz" },
         { "linkedin": "https://linkedin.com/in/nunocoracao" },
-        { "twitter": "https://twitter.com/nunocoracao" },
-        { "instagram": "https://instagram.com/nunocoracao" },
-        { "medium": "https://medium.com/@nunocoracao" },
+        { "x-twitter": "https://twitter.com/nunocoracao" },
+        { "bluesky": "https://bsky.app/profile/nuno.bsky.social" },
         { "github": "https://github.com/nunocoracao" },
-        { "goodreads": "http://goodreads.com/nunocoracao" },
-        { "keybase": "https://keybase.io/nunocoracao" },
-        { "reddit": "https://reddit.com/user/nunoheart" }
+        { "instagram": "https://instagram.com/nunocoracao" },
+        { "goodreads": "http://goodreads.com/nunocoracao" }
     ]
 }
 ```

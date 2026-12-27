@@ -20,6 +20,8 @@ article:
   this_article: "Denna artikel"
   related_articles: "Relaterade"
   reply_by_email: "Svara via email"
+  reply_to: "Svar på {{ .Title }}"
+  opens_new_tab: "öppnas i en ny flik"
 
 a11y:
   title: "Tillgänglighetsinställningar"
@@ -57,6 +59,8 @@ search:
   open_button_title: "Sök (/)"
   close_button_title: "Stäng (Esc)"
   input_placeholder: "Sök"
+  no_results: "Inga resultat"
+  results_count: "Resultat: %d"
 
 sharing:
   email: "Skicka med e-post"
@@ -72,3 +76,13 @@ shortcode:
 
 recent:
   show_more: "Visa mer"
+
+cookie_notice:
+  message_with_link: "Denna webbplats använder cookies och liknande tekniker. Läs vår integritetspolicy"
+  message: "Denna webbplats använder cookies och liknande tekniker. Genom att använda denna webbplats godkänner du detta."
+  privacy_policy: "integritetspolicy"
+  button: "Förstått"
+  image_alt: "Cookie-ikon"
+
+kofi:
+  support_me: "Stöd mig"
